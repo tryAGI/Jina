@@ -35,7 +35,7 @@ namespace Jina
     /// | `AUTH_INVALID_API_KEY` | 401 | Invalid API key |<br/>
     /// | `AUTH_INVALID_FORMAT` | 401 | Invalid authorization format |<br/>
     /// | `AUTH_MISSING_API_KEY` | 401 | Authentication required |<br/>
-    /// | `AUTHZ_INSUFFICIENT_BALANCE` | 403 | Insufficient account balance |<br/>
+    /// | `AUTHZ_INSUFFICIENT_BALANCE` | 402 | Insufficient account balance |<br/>
     /// | `AUTHZ_RESOURCE_LIMIT_EXCEEDED` | 403 | Resource limit exceeded for your plan |<br/>
     /// | `RESOURCE_NOT_FOUND` | 404 | &lt;resource_type&gt; '&lt;resource_id&gt;' not found or access denied |<br/>
     /// | `CONFLICT_RESOURCE_BUSY` | 409 | &lt;resource_type&gt; '&lt;resource_id&gt;' is currently being modified |<br/>
