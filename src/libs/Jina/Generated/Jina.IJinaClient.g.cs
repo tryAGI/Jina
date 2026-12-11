@@ -35,6 +35,7 @@ namespace Jina
     /// | `AUTH_INVALID_API_KEY` | 401 | Invalid API key |<br/>
     /// | `AUTH_INVALID_FORMAT` | 401 | Invalid authorization format |<br/>
     /// | `AUTH_MISSING_API_KEY` | 401 | Authentication required |<br/>
+    /// | `AUTHZ_CREDIT_LIMIT_REACHED` | 402 | Credit limit reached |<br/>
     /// | `AUTHZ_INSUFFICIENT_BALANCE` | 402 | Insufficient account balance |<br/>
     /// | `AUTHZ_RESOURCE_LIMIT_EXCEEDED` | 403 | Resource limit exceeded for your plan |<br/>
     /// | `RESOURCE_NOT_FOUND` | 404 | &lt;resource_type&gt; '&lt;resource_id&gt;' not found or access denied |<br/>
@@ -91,6 +92,12 @@ namespace Jina
         /// Submit with `POST /v1/batch/embeddings`, poll `GET /v1/batch/{batch_id}` until the status is `completed`, then fetch `GET /v1/batch/{batch_id}/output`. Input is OpenAI-compatible JSONL with `custom_id` and `body.input`. Output files expire after 24 hours, and a webhook can be called on completion.
         /// </summary>
         public BatchEmbeddingsClient BatchEmbeddings { get; }
+
+        /// <summary>
+        /// Ask named questions about one state and get a probability for every option. A question is a `choice` among named options, a `noul` (a yes/no question), or a `score` against criteria; one request can ask many, and the answers come back under the same names.<br/>
+        /// The request and response follow the System One schema, and the same endpoint also answers at `POST /v1/systemone`, the path typesafe-sdk calls: an SDK client works by pointing its base URL here and setting `model` to `jina-decision-v1`. Only `usage.input_tokens` is billed, counting the state once per request plus each question's own text; output tokens are free.
+        /// </summary>
+        public DecisionModelsClient DecisionModels { get; }
 
         /// <summary>
         /// Document transcription over the OpenAI chat completions schema. Point any OpenAI-compatible client at the server URL above with `/v1` appended, set `model`, and send a page image; the response is the page as text or markdown, tables and layout preserved.<br/>
