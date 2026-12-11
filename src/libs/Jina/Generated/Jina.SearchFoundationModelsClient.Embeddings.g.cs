@@ -413,7 +413,7 @@ namespace Jina
                                         h => h.Key,
                                         h => h.Value));
                             }
-                            // Payment Required: `AUTHZ_INSUFFICIENT_BALANCE`
+                            // Payment Required: `AUTHZ_CREDIT_LIMIT_REACHED`, `AUTHZ_INSUFFICIENT_BALANCE`
                             if ((int)__response.StatusCode == 402)
                             {
                                 string? __content_402 = null;

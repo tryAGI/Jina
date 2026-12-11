@@ -95,6 +95,14 @@ namespace Jina
 
             typeof(global::Jina.JsonConverters.ColbertV2RequestInputTypeNullableJsonConverter),
 
+            typeof(global::Jina.JsonConverters.DecisionRequestQuestionsDiscriminatorTypeJsonConverter),
+
+            typeof(global::Jina.JsonConverters.DecisionRequestQuestionsDiscriminatorTypeNullableJsonConverter),
+
+            typeof(global::Jina.JsonConverters.DecisionResponseAnswersDiscriminatorTypeJsonConverter),
+
+            typeof(global::Jina.JsonConverters.DecisionResponseAnswersDiscriminatorTypeNullableJsonConverter),
+
             typeof(global::Jina.JsonConverters.EmbeddingsV2RequestEmbeddingTypeJsonConverter),
 
             typeof(global::Jina.JsonConverters.EmbeddingsV2RequestEmbeddingTypeNullableJsonConverter),
@@ -167,6 +175,10 @@ namespace Jina
 
             typeof(global::Jina.JsonConverters.ContentVariant2ItemJsonConverter),
 
+            typeof(global::Jina.JsonConverters.QuestionsJsonConverter),
+
+            typeof(global::Jina.JsonConverters.AnswersJsonConverter),
+
             typeof(global::Jina.JsonConverters.EmbeddingsV1EmbeddingsPostRequestJsonConverter),
 
             typeof(global::Jina.JsonConverters.RerankV1RerankPostRequestJsonConverter),
@@ -174,6 +186,10 @@ namespace Jina
             typeof(global::Jina.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>>),
 
             typeof(global::Jina.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::Jina.ContentVariant2Item>>),
+
+            typeof(global::Jina.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>),
+
+            typeof(global::Jina.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>),
 
             typeof(global::Jina.JsonConverters.AnyOfJsonConverter<global::Jina.ClipV1RequestEmbeddingType?, global::System.Collections.Generic.IList<global::Jina.ClipV1RequestEmbeddingTypeItem>>),
 
@@ -211,6 +227,8 @@ namespace Jina
 
             typeof(global::Jina.JsonConverters.AnyOfJsonConverter<string, global::Jina.TextDoc>),
 
+            typeof(global::Jina.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>),
+
             typeof(global::Jina.JsonConverters.AnyOfJsonConverter<global::System.Collections.Generic.IList<global::Jina.SingleEmbeddingData>, global::System.Collections.Generic.IList<global::Jina.MultiEmbeddingData>, global::System.Collections.Generic.IList<global::System.Collections.Generic.Dictionary<string, double>>>),
 
             typeof(global::Jina.JsonConverters.AnyOfJsonConverter<global::Jina.EmbeddingUsage, global::Jina.ELSERV2EmbeddingUsage, global::Jina.BaseUsage>),
@@ -243,6 +261,12 @@ namespace Jina
 
             typeof(global::Jina.JsonConverters.AnyOfJsonConverter<global::System.Collections.Generic.IList<string>, global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<double>>>),
 
+            typeof(global::Jina.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>),
+
+            typeof(global::Jina.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>),
+
+            typeof(global::Jina.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>),
+
             typeof(global::Jina.JsonConverters.AnyOfJsonConverter<string, global::Jina.TextDoc, global::Jina.ImageDoc>),
 
             typeof(global::Jina.JsonConverters.AnyOfJsonConverter<string, global::Jina.ImageDoc>),
@@ -250,6 +274,12 @@ namespace Jina
             typeof(global::Jina.JsonConverters.AnyOfJsonConverter<string, global::Jina.TextDoc>),
 
             typeof(global::Jina.JsonConverters.AnyOfJsonConverter<string, global::Jina.TextDoc, global::Jina.ImageDoc>),
+
+            typeof(global::Jina.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>),
+
+            typeof(global::Jina.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>),
+
+            typeof(global::Jina.JsonConverters.AnyOfJsonConverter<string, object, global::System.Collections.Generic.IList<object>>),
 
             typeof(global::Jina.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<double>, global::System.Collections.Generic.Dictionary<string, double>>),
 
@@ -295,6 +325,9 @@ namespace Jina
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.ChatMessageContentVariant2ItemDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.ChatMessageContentVariant2ItemDiscriminatorType), TypeInfoPropertyName = "ChatMessageContentVariant2ItemDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.ChatMessageRole), TypeInfoPropertyName = "ChatMessageRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.ChoiceAnswer))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.ChoiceQuestion))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.AnyOf<string, object, global::System.Collections.Generic.IList<object>>), TypeInfoPropertyName = "AnyOfStringObjectIListObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.ClipV1Request))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.AnyOf<global::Jina.ClipV1RequestEmbeddingType?, global::System.Collections.Generic.IList<global::Jina.ClipV1RequestEmbeddingTypeItem>>), TypeInfoPropertyName = "AnyOfClipV1RequestEmbeddingTypeIListClipV1RequestEmbeddingTypeItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.ClipV1RequestEmbeddingType), TypeInfoPropertyName = "ClipV1RequestEmbeddingType2")]
@@ -338,6 +371,19 @@ namespace Jina
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Jina.ColbertV2RequestEmbeddingTypeItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.ColbertV2RequestEmbeddingTypeItem), TypeInfoPropertyName = "ColbertV2RequestEmbeddingTypeItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.ColbertV2RequestInputType), TypeInfoPropertyName = "ColbertV2RequestInputType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.DecisionRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.Questions), TypeInfoPropertyName = "Questions2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.NoulQuestion))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.ScoreQuestion))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.DecisionRequestQuestionsDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.DecisionRequestQuestionsDiscriminatorType), TypeInfoPropertyName = "DecisionRequestQuestionsDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.DecisionResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.Answers), TypeInfoPropertyName = "Answers2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.NoulAnswer))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.ScoreAnswer))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.DecisionResponseAnswersDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.DecisionResponseAnswersDiscriminatorType), TypeInfoPropertyName = "DecisionResponseAnswersDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.DecisionUsage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.ELSERV2EmbeddingUsage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.EmbeddingResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.AnyOf<global::System.Collections.Generic.IList<global::Jina.SingleEmbeddingData>, global::System.Collections.Generic.IList<global::Jina.MultiEmbeddingData>, global::System.Collections.Generic.IList<global::System.Collections.Generic.Dictionary<string, double>>>), TypeInfoPropertyName = "AnyOfIListSingleEmbeddingDataIListMultiEmbeddingDataIListDictionaryStringDouble2")]
@@ -395,6 +441,7 @@ namespace Jina
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.AnyOf<global::System.Collections.Generic.IList<string>, global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<double>>>), TypeInfoPropertyName = "AnyOfIListStringIListIListDouble2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<double>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.NoulCriteria))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.OpenAIError))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.OpenAIErrorResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.RerankerM0Request))]
@@ -404,6 +451,7 @@ namespace Jina
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.RerankingResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Jina.RerankingResult>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.RerankingResult))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Jina.AnyOf<string, object, global::System.Collections.Generic.IList<object>>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.AnyOf<string, global::System.Collections.Generic.IList<double>, global::System.Collections.Generic.Dictionary<string, double>>), TypeInfoPropertyName = "AnyOfStringIListDoubleDictionaryStringDouble2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.TextRerankerRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.TextRerankerRequestModel), TypeInfoPropertyName = "TextRerankerRequestModel2")]
@@ -420,6 +468,7 @@ namespace Jina
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.AnyOf<string, global::System.Collections.Generic.List<global::Jina.ContentVariant2Item>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Jina.ContentVariant2Item>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.AnyOf<string, object, global::System.Collections.Generic.List<object>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.AnyOf<global::Jina.ClipV1RequestEmbeddingType?, global::System.Collections.Generic.List<global::Jina.ClipV1RequestEmbeddingTypeItem>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Jina.ClipV1RequestEmbeddingTypeItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.AnyOf<string, global::Jina.TextDoc, global::Jina.ImageDoc, global::Jina.PDFDoc, global::System.Collections.Generic.List<global::Jina.AnyOf<string, global::Jina.TextDoc, global::Jina.ImageDoc>>>))]
@@ -458,6 +507,7 @@ namespace Jina
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::System.Collections.Generic.List<double>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Jina.RerankingResult>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Jina.AnyOf<string, object, global::System.Collections.Generic.List<object>>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Jina.AnyOf<string, global::System.Collections.Generic.List<double>, global::System.Collections.Generic.Dictionary<string, double>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Jina.BatchStatus>))]
     public sealed partial class SourceGenerationContext : global::System.Text.Json.Serialization.JsonSerializerContext
