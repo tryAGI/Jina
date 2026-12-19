@@ -76,6 +76,14 @@ namespace Jina
         ///
         /// </summary>
         JinaEmbeddingsV5TextSmall,
+        /// <summary>
+        ///
+        /// </summary>
+        JinaEmbeddingsV51OmniNano,
+        /// <summary>
+        ///
+        /// </summary>
+        JinaEmbeddingsV51OmniSmall,
     }
 
     /// <summary>
@@ -107,6 +115,8 @@ namespace Jina
                 EmbeddingsV1EmbeddingsPostRequestDiscriminatorModel.JinaEmbeddingsV5OmniSmall => "jina-embeddings-v5-omni-small",
                 EmbeddingsV1EmbeddingsPostRequestDiscriminatorModel.JinaEmbeddingsV5TextNano => "jina-embeddings-v5-text-nano",
                 EmbeddingsV1EmbeddingsPostRequestDiscriminatorModel.JinaEmbeddingsV5TextSmall => "jina-embeddings-v5-text-small",
+                EmbeddingsV1EmbeddingsPostRequestDiscriminatorModel.JinaEmbeddingsV51OmniNano => "jina-embeddings-v5.1-omni-nano",
+                EmbeddingsV1EmbeddingsPostRequestDiscriminatorModel.JinaEmbeddingsV51OmniSmall => "jina-embeddings-v5.1-omni-small",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -134,6 +144,8 @@ namespace Jina
                 "jina-embeddings-v5-omni-small" => EmbeddingsV1EmbeddingsPostRequestDiscriminatorModel.JinaEmbeddingsV5OmniSmall,
                 "jina-embeddings-v5-text-nano" => EmbeddingsV1EmbeddingsPostRequestDiscriminatorModel.JinaEmbeddingsV5TextNano,
                 "jina-embeddings-v5-text-small" => EmbeddingsV1EmbeddingsPostRequestDiscriminatorModel.JinaEmbeddingsV5TextSmall,
+                "jina-embeddings-v5.1-omni-nano" => EmbeddingsV1EmbeddingsPostRequestDiscriminatorModel.JinaEmbeddingsV51OmniNano,
+                "jina-embeddings-v5.1-omni-small" => EmbeddingsV1EmbeddingsPostRequestDiscriminatorModel.JinaEmbeddingsV51OmniSmall,
                 _ => null,
             };
         }
